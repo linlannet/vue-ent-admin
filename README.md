@@ -1,6 +1,6 @@
-<div align="center"> <a href="https://github.com/anncwb/vue-vben-admin"> <img alt="VbenAdmin Logo" width="200" height="200" src="https://anncwb.github.io/anncwb/images/logo.png"> </a> <br> <br>
+<div align="center"> <a href="https://github.com/anncwb/vue-linlan-admin"> <img alt="VbenAdmin Logo" width="200" height="200" src="https://anncwb.github.io/anncwb/images/logo.png"> </a> <br> <br>
 
-[![license](https://img.shields.io/github/license/anncwb/vue-vben-admin.svg)](LICENSE)
+[![license](https://img.shields.io/github/license/anncwb/vue-linlan-admin.svg)](LICENSE)
 
 <h1>linlan front admin</h1>
 </div>
@@ -23,10 +23,10 @@ linlan front admin is a free and open source middle platform/back-end template. 
 
 ## Preview
 
-- [vue-vben-admin](https://vben.vvbin.cn/) - Full version (Chinese)
-- [vue-vben-admin-gh-pages](https://anncwb.github.io/vue-vben-admin/) - Full version (github hosted)
-- [vben-admin-thin-next](https://vben.vvbin.cn/thin/next/) - Simplified Version (Chinese)
-- [vben-admin-thin-gh-pages](https://anncwb.github.io/vben-admin-thin-next/) -Simplified Version (github hosted)
+- [vue-linlan-admin](https://vben.vvbin.cn/) - Full version (Chinese)
+- [vue-linlan-admin-gh-pages](https://anncwb.github.io/vue-linlan-admin/) - Full version (github hosted)
+- [linlan-admin-thin-next](https://vben.vvbin.cn/thin/next/) - Simplified Version (Chinese)
+- [linlan-admin-thin-gh-pages](https://anncwb.github.io/linlan-admin-thin-next/) -Simplified Version (github hosted)
 
 Test account: vben/123456
 
@@ -40,7 +40,7 @@ Test account: vben/123456
 
 Open the project in Gitpod (free online dev environment for GitHub) and start coding immediately.
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/anncwb/vue-vben-admin)
+[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/anncwb/vue-linlan-admin)
 
 ## Documentation
 
@@ -62,13 +62,13 @@ Open the project in Gitpod (free online dev environment for GitHub) and start co
 - Get the project code
 
 ```bash
-git clone https://github.com/anncwb/vue-vben-admin.git
+git clone https://github.com/anncwb/vue-linlan-admin.git
 ```
 
 - Install dependencies
 
 ```bash
-cd vue-vben-admin
+cd vue-linlan-admin
 
 pnpm install
 
@@ -93,13 +93,13 @@ pnpm build
 #### build image
 
 ```bash
-docker build -t vue-vben-admin .
+docker build -t vue-linlan-admin .
 ```
 
 #### Use environment variables to achieve differentiated container deployment. Specify service endpoint by assigning `VG_BASE_URL`. In the following example, `http://localhost:3333` is used as the back-end service address and the container is mapped to port `6666`:
 
 ```bash
-docker run --name vue-vben-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:3333 vue-vben-admin
+docker run --name vue-linlan-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:3333 vue-linlan-admin
 ```
 
 Then you can navigate to `http://localhost:6666`
@@ -110,12 +110,12 @@ Then you can navigate to `http://localhost:6666`
 
 ## Project
 
-- [vue-vben-admin](https://github.com/anncwb/vue-vben-admin) - full version
-- [vue-vben-admin-thin-next](https://github.com/anncwb/vben-admin-thin-next) - Simplified version
+- [vue-linlan-admin](https://github.com/anncwb/vue-linlan-admin) - full version
+- [vue-linlan-admin-thin-next](https://github.com/anncwb/linlan-admin-thin-next) - Simplified version
 
 ## How to contribute
 
-You are very welcome to join！[Raise an issue](https://github.com/anncwb/vue-vben-admin/issues/new/choose) or submit a Pull Request。
+You are very welcome to join！[Raise an issue](https://github.com/anncwb/vue-linlan-admin/issues/new/choose) or submit a Pull Request。
 
 **Pull Request:**
 
@@ -172,7 +172,7 @@ Support modern browsers, doesn't include IE
 
 ## Star History Chart
 
-[![Star History Chart](https://api.star-history.com/svg?repos=vbenjs/vue-vben-admin&type=Date)](https://star-history.com/#vbenjs/vue-vben-admin&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=vbenjs/vue-linlan-admin&type=Date)](https://star-history.com/#vbenjs/vue-linlan-admin&Date)
 
 ## License
 

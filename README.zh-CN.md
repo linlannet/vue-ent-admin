@@ -1,6 +1,6 @@
-<div align="center"> <a href="https://github.com/anncwb/vue-vben-admin"> <img alt="VbenAdmin Logo" width="200" height="200" src="https://anncwb.github.io/anncwb/images/logo.png"> </a> <br> <br>
+<div align="center"> <a href="https://github.com/anncwb/vue-linlan-admin"> <img alt="VbenAdmin Logo" width="200" height="200" src="https://anncwb.github.io/anncwb/images/logo.png"> </a> <br> <br>
 
-[![license](https://img.shields.io/github/license/anncwb/vue-vben-admin.svg)](LICENSE)
+[![license](https://img.shields.io/github/license/anncwb/vue-linlan-admin.svg)](LICENSE)
 
 <h1>linlan front admin</h1>
 </div>
@@ -23,10 +23,10 @@ linlan front admin 是一个免费开源的中后台模版。使用了最新的`
 
 ## 预览
 
-- [vue-vben-admin](https://vben.vvbin.cn/) - 完整版中文站点
-- [vue-vben-admin-gh-pages](https://anncwb.github.io/vue-vben-admin/) - 完整版 github 站点
-- [vben-admin-thin-next](https://vben.vvbin.cn/thin/next/) - 简化版中文站点
-- [vben-admin-thin-gh-pages](https://anncwb.github.io/vben-admin-thin-next/) - 简化版 github 站点
+- [vue-linlan-admin](https://vben.vvbin.cn/) - 完整版中文站点
+- [vue-linlan-admin-gh-pages](https://anncwb.github.io/vue-linlan-admin/) - 完整版 github 站点
+- [linlan-admin-thin-next](https://vben.vvbin.cn/thin/next/) - 简化版中文站点
+- [linlan-admin-thin-gh-pages](https://anncwb.github.io/linlan-admin-thin-next/) - 简化版 github 站点
 
 测试账号: vben/123456
 
@@ -40,7 +40,7 @@ linlan front admin 是一个免费开源的中后台模版。使用了最新的`
 
 在 Gitpod（适用于 GitHub 的免费在线开发环境）中打开项目，并立即开始编码.
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/anncwb/vue-vben-admin)
+[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/anncwb/vue-linlan-admin)
 
 ## 文档
 
@@ -62,13 +62,13 @@ linlan front admin 是一个免费开源的中后台模版。使用了最新的`
 - 获取项目代码
 
 ```bash
-git clone https://github.com/anncwb/vue-vben-admin.git
+git clone https://github.com/anncwb/vue-linlan-admin.git
 ```
 
 - 安装依赖
 
 ```bash
-cd vue-vben-admin
+cd vue-linlan-admin
 
 pnpm install
 
@@ -93,13 +93,13 @@ pnpm build
 #### 构建镜像
 
 ```bash
-docker build -t vue-vben-admin .
+docker build -t vue-linlan-admin .
 ```
 
 #### 动态使用环境变量实现容器差异化部署,通过不同的 VG_BASE_URL 环境变量，指向不同的后端服务地址，下面例子使用 http://localhost:3333 作为后端服务地址，并且将容器映射到 6666 端口
 
 ```bash
-docker run --name vue-vben-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:3333 vue-vben-admin
+docker run --name vue-linlan-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:3333 vue-linlan-admin
 ```
 
 而后可以打开 http://localhost:6666 访问
@@ -110,12 +110,12 @@ docker run --name vue-vben-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:
 
 ## 项目地址
 
-- [vue-vben-admin](https://github.com/anncwb/vue-vben-admin) - 完整版
-- [vue-vben-admin-thin-next](https://github.com/anncwb/vben-admin-thin-next) - 简化版
+- [vue-linlan-admin](https://github.com/anncwb/vue-linlan-admin) - 完整版
+- [vue-linlan-admin-thin-next](https://github.com/anncwb/linlan-admin-thin-next) - 简化版
 
 ## 如何贡献
 
-非常欢迎你的加入！[提一个 Issue](https://github.com/anncwb/vue-vben-admin/issues/new/choose) 或者提交一个 Pull Request。
+非常欢迎你的加入！[提一个 Issue](https://github.com/anncwb/vue-linlan-admin/issues/new/choose) 或者提交一个 Pull Request。
 
 **Pull Request:**
 
@@ -177,13 +177,13 @@ docker run --name vue-vben-admin -d -p 6666:80  -e VG_BASE_URL=http://localhost:
 
 ## 交流
 
-`Vue-vben-Admin` 是完全开源免费的项目，在帮助开发者更方便地进行中大型管理系统开发，同时也提供 QQ 交流群使用问题欢迎在群内提问。
+`Vue-linlan-admin` 是完全开源免费的项目，在帮助开发者更方便地进行中大型管理系统开发，同时也提供 QQ 交流群使用问题欢迎在群内提问。
 
 - QQ 群 `569291866`
 
 ## Star 历史
 
-[![Star History Chart](https://api.star-history.com/svg?repos=vbenjs/vue-vben-admin&type=Date)](https://star-history.com/#vbenjs/vue-vben-admin&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=vbenjs/vue-linlan-admin&type=Date)](https://star-history.com/#vbenjs/vue-linlan-admin&Date)
 
 ## License
 
