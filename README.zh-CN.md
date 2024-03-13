@@ -110,12 +110,7 @@ docker run --name vue-linlan-admin -d -p 6666:80  -e VG_BASE_URL=http://localhos
 
 ## 项目地址
 
-- [vue-linlan-admin](https://github.com/anncwb/vue-linlan-admin) - 完整版
-- [vue-linlan-admin-thin-next](https://github.com/anncwb/linlan-admin-thin-next) - 简化版
-
 ## 如何贡献
-
-非常欢迎你的加入！[提一个 Issue](https://github.com/anncwb/vue-linlan-admin/issues/new/choose) 或者提交一个 Pull Request。
 
 **Pull Request:**
 
@@ -169,22 +164,4 @@ docker run --name vue-linlan-admin -d -p 6666:80  -e VG_BASE_URL=http://localhos
 
 ## 维护者
 
-[@Vben](https://github.com/anncwb) [@Jinmao](https://github.com/jinmao88)
-
 ## 感谢
-
-<img src="https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.png" alt="JetBrains Logo (Main) logo." height='120'>
-
-## 交流
-
-`Vue-linlan-admin` 是完全开源免费的项目，在帮助开发者更方便地进行中大型管理系统开发，同时也提供 QQ 交流群使用问题欢迎在群内提问。
-
-- QQ 群 `569291866`
-
-## Star 历史
-
-[![Star History Chart](https://api.star-history.com/svg?repos=vbenjs/vue-linlan-admin&type=Date)](https://star-history.com/#vbenjs/vue-linlan-admin&Date)
-
-## License
-
-[MIT © Vben-2020](./LICENSE)

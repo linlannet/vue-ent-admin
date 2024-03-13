@@ -1,6 +1,6 @@
 {
   "name": "linlan-admin",
-  "version": "2.10.1",
+  "version": "0.0.1",
   "homepage": "https://github.com/vbenjs/vue-linlan-admin",
   "bugs": {
     "url": "https://github.com/vbenjs/vue-linlan-admin/issues"
@@ -11,9 +11,9 @@
   },
   "license": "MIT",
   "author": {
-    "name": "vben",
-    "email": "anncwb@126.com",
-    "url": "https://github.com/anncwb"
+    "name": "linlan",
+    "email": "linlan@hotmail.com",
+    "url": "https://github.com/linlan"
   },
   "type": "module",
   "scripts": {
