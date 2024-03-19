@@ -2,8 +2,9 @@
  * @description: Login interface parameters
  */
 export interface LoginParams {
-  username: string;
+  userkey: string;
   password: string;
+  siteId: string;
 }
 
 export interface RoleInfo {

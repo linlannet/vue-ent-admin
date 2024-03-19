@@ -161,6 +161,10 @@ const transform: AxiosTransform = {
       (config as Recordable).headers.Authorization = options.authenticationScheme
         ? `${options.authenticationScheme} ${token}`
         : token;
+      // token 信息
+      if (!(config as Recordable).headers.token) {
+        (config as Recordable).headers.token = token;
+      }
     }
     return config;
   },
