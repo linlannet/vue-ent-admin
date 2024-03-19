@@ -16,6 +16,7 @@ import { Persistent } from '@/utils/cache/persistent';
 import { darkMode } from '@/settings/designSetting';
 import { resetRouter } from '@/router';
 import { deepMerge } from '@/utils';
+import { getAppInfo } from '@/api/sys/app';
 
 interface AppState {
   darkMode?: ThemeEnum;
@@ -25,6 +26,7 @@ interface AppState {
   projectConfig: ProjectConfig | null;
   // When the window shrinks, remember some states, and restore these states when the window is restored
   beforeMiniInfo: BeforeMiniState;
+  appConfigInfo: any;
 }
 let timeId: TimeoutHandle;
 export const useAppStore = defineStore({
@@ -34,6 +36,7 @@ export const useAppStore = defineStore({
     pageLoading: false,
     projectConfig: Persistent.getLocal(PROJ_CFG_KEY),
     beforeMiniInfo: {},
+    appConfigInfo: {},
   }),
   getters: {
     getPageLoading(state): boolean {
@@ -71,7 +74,6 @@ export const useAppStore = defineStore({
     setPageLoading(loading: boolean): void {
       this.pageLoading = loading;
     },
-
     setDarkMode(mode: ThemeEnum): void {
       this.darkMode = mode;
       localStorage.setItem(APP_DARK_MODE_KEY, mode);
@@ -105,6 +107,10 @@ export const useAppStore = defineStore({
         this.setPageLoading(loading);
         clearTimeout(timeId);
       }
+    },
+    async getAppconfigInfo() {
+      const appInfo = await getAppInfo();
+      this.appConfigInfo = appInfo;
     },
     setApiAddress(config: ApiAddress): void {
       localStorage.setItem(API_ADDRESS, JSON.stringify(config));

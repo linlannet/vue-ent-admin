@@ -21,7 +21,7 @@ import { deepMerge } from '@/utils';
 import { Persistent } from '@/utils/cache/persistent';
 
 // Initial project configuration
-export function initAppConfigStore() {
+export async function initAppConfigStore() {
   const localeStore = useLocaleStore();
   const appStore = useAppStore();
   let projCfg: ProjectConfig = Persistent.getLocal(PROJ_CFG_KEY) as ProjectConfig;
@@ -57,6 +57,9 @@ export function initAppConfigStore() {
   setTimeout(() => {
     clearObsoleteStorage();
   }, 16);
+
+  // 站点配置读取
+  appStore.getAppconfigInfo();
 }
 
 /**
