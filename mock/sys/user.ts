@@ -82,7 +82,7 @@ export default [
     },
   },
   {
-    url: '/basic-api/getPermCode',
+    url: '/ygf-stage/getPermCode',
     timeout: 200,
     method: 'get',
     response: (request: requestParams) => {

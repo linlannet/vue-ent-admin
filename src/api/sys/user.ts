@@ -7,7 +7,6 @@ enum Api {
   Login = '/api/app/gateway/V2/login',
   Logout = '/api/app/member/V2/applogout',
   GetUserInfo = '/api/app/gateway/V2/workUserInfo',
-  GetPermCode = '/getPermCode',
   TestRetry = '/testRetry',
 }
 
@@ -34,10 +33,6 @@ export function loginApi(params: LoginParams, mode: ErrorMessageMode = 'modal') 
  */
 export function getUserInfo() {
   return defHttp.get<GetUserInfoModel>({ url: Api.GetUserInfo }, { errorMessageMode: 'none' });
-}
-
-export function getPermCode() {
-  return defHttp.get<string[]>({ url: Api.GetPermCode });
 }
 
 export function doLogout() {

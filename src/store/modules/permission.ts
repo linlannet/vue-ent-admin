@@ -4,6 +4,7 @@ import { defineStore } from 'pinia';
 import { store } from '@/store';
 import { useI18n } from '@/hooks/web/useI18n';
 import { useUserStore } from './user';
+import { useMenuStore } from './menu';
 import { useAppStoreWithOut } from './app';
 import { toRaw } from 'vue';
 import { transformObjToRoute, flatMultiLevelRoutes } from '@/router/helper/routeHelper';
@@ -15,12 +16,7 @@ import { PermissionModeEnum } from '@/enums/appEnum';
 
 import { asyncRoutes } from '@/router/routes';
 import { ERROR_LOG_ROUTE, PAGE_NOT_FOUND_ROUTE } from '@/router/routes/basic';
-
 import { filter } from '@/utils/helper/treeHelper';
-
-import { getMenuList } from '@/api/sys/menu';
-import { getPermCode } from '@/api/sys/user';
-
 import { useMessage } from '@/hooks/web/useMessage';
 import { PageEnum } from '@/enums/pageEnum';
 
@@ -104,7 +100,7 @@ export const usePermissionStore = defineStore({
       this.lastBuildMenuTime = 0;
     },
     async changePermissionCode() {
-      const codeList = await getPermCode();
+      const codeList = ['1000', '3000', '5000'];
       this.setPermCodeList(codeList);
     },
 
@@ -222,7 +218,7 @@ export const usePermissionStore = defineStore({
           let routeList: AppRouteRecordRaw[] = [];
           try {
             await this.changePermissionCode();
-            routeList = (await getMenuList()) as AppRouteRecordRaw[];
+            routeList = (await useMenuStore().getMenuList()) as AppRouteRecordRaw[];
           } catch (error) {
             console.error(error);
           }
