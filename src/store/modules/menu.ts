@@ -1,6 +1,7 @@
 import { defineStore } from 'pinia';
 import { store } from '@/store';
 import { useUserStore } from './user';
+import { useAppStore } from './app';
 import { getMenuList } from '@/api/sys/menu';
 
 interface UserState {
@@ -19,8 +20,9 @@ export const useMenuStore = defineStore({
     },
   },
   actions: {
-    async getMenuList(): Promise<any[]> {
+    async getMenuListAction(): Promise<any[]> {
       const userStore = useUserStore();
+      const appStore = useAppStore();
       const uInfo = userStore.getUserInfo as any;
       const params = {
         type: 0,
@@ -29,7 +31,7 @@ export const useMenuStore = defineStore({
         positionId: uInfo?.positionId,
         organId: uInfo?.organId,
         areaId: uInfo?.powerAreaId,
-        appId: 'PA-WIOC',
+        appId: appStore?.appConfigInfo?.appConfigInfo?.appConf?.appId,
       };
       const menuList = await getMenuList(params);
       this.menuList = menuList;

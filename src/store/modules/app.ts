@@ -69,6 +69,9 @@ export const useAppStore = defineStore({
     getApiAddress() {
       return JSON.parse(localStorage.getItem(API_ADDRESS) || '{}');
     },
+    getAppConfigInfo(state) {
+      return state.appConfigInfo;
+    },
   },
   actions: {
     setPageLoading(loading: boolean): void {

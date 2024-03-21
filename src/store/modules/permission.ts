@@ -215,17 +215,18 @@ export const usePermissionStore = defineStore({
           // 模拟从后台获取权限码，
           // this function may only need to be executed once, and the actual project can be put at the right time by itself
           // 这个功能可能只需要执行一次，实际项目可以自己放在合适的时间
-          let routeList: AppRouteRecordRaw[] = [];
+          let routeList: any;
           try {
             await this.changePermissionCode();
-            routeList = (await useMenuStore().getMenuList()) as AppRouteRecordRaw[];
+            const menuStore = useMenuStore();
+            routeList = await menuStore.getMenuListAction();
           } catch (error) {
             console.error(error);
           }
 
           // Dynamically introduce components
           // 动态引入组件
-          routeList = transformObjToRoute(routeList);
+          routeList = transformObjToRoute(routeList?.menuList);
 
           //  Background routing to menu structure
           //  后台路由到菜单结构
