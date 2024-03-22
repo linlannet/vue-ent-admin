@@ -66,10 +66,27 @@ function dynamicImport(
     return EXCEPTION_COMPONENT;
   }
 }
-
+// 平面数据转成树形结构
+function line2Tree(routes: any[]) {
+  routes.forEach((route) => {
+    if (!route.parentId) {
+      route.component = 'LAYOUT';
+    } else {
+      route.component = '/dashboard/analysis/index';
+    }
+    route.meta = {
+      title: route.name,
+      icon: 'ion:document',
+    };
+    route.path = '/' + (route.url || 'dashboard' + route.id);
+    route.children = routes.filter((item) => item.parentId === route.id);
+  });
+  return routes.filter((route) => !route.parentId);
+}
 // Turn background objects into routing objects
 // 将背景对象变成路由对象
 export function transformObjToRoute<T = AppRouteModule>(routeList: AppRouteModule[]): T[] {
+  routeList = line2Tree(routeList);
   routeList.forEach((route) => {
     const component = route.component as string;
     if (component) {
